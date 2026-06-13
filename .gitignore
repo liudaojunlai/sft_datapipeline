@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Data / Output
+output/
+output_backup_10/
+checkpoints/
+
+# Logs
+*.log
+run.log
+
+# Environment
+.env
+venv/
+.venv/
